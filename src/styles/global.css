@@ -5,18 +5,18 @@
 
 /* Custom theme using Tailwind v4 CSS-first config */
 @theme {
-  --color-bg: #091214;
-  --color-surface: #0f1a1e;
-  --color-surface-hover: #152428;
+  --color-bg: #151216;
+  --color-surface: #211b22;
+  --color-surface-hover: #2d2430;
   --color-border: rgba(255, 255, 255, 0.12);
-  --color-text: #f1f5f9;
-  --color-text-secondary: #b8c5d4;
-  --color-accent: #22d3ee;
-  --color-accent-hover: #67e8f9;
-  --color-on-accent: #091214;
-  --color-highlight: #f59e0b;
-  --color-topic-privacy: #2dd4bf;
-  --color-topic-watermark: #fb923c;
+  --color-text: #f7f3f5;
+  --color-text-secondary: #c9bec8;
+  --color-accent: #e2a1c0;
+  --color-accent-hover: #efbed5;
+  --color-on-accent: #151216;
+  --color-highlight: #dfb66e;
+  --color-topic-privacy: #c7a3d7;
+  --color-topic-watermark: #dfb66e;
 
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -30,18 +30,18 @@ html {
 
 /* Light mode overrides */
 html.light {
-  --color-bg: #f8fafb;
+  --color-bg: #faf7f9;
   --color-surface: #ffffff;
-  --color-surface-hover: #eef2f5;
+  --color-surface-hover: #f2eaf0;
   --color-border: rgba(0, 0, 0, 0.12);
-  --color-text: #0f172a;
-  --color-text-secondary: #2d3748;
-  --color-accent: #0e7490;
-  --color-accent-hover: #155e75;
+  --color-text: #261c27;
+  --color-text-secondary: #594b58;
+  --color-accent: #85365e;
+  --color-accent-hover: #692747;
   --color-on-accent: #ffffff;
-  --color-highlight: #b45309;
-  --color-topic-privacy: #0f766e;
-  --color-topic-watermark: #c2410c;
+  --color-highlight: #946313;
+  --color-topic-privacy: #77528c;
+  --color-topic-watermark: #946313;
 }
 
 body {

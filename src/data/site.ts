@@ -5,7 +5,7 @@ export const siteConfig = {
     "PhD candidate researching privacy-preserving machine learning and content watermarking at the University of Waterloo.",
   url: "https://abdulrahmandiaa.ca",
   email: "a2diaa@uwaterloo.ca",
-  image: "/images/bio-photo.jpeg",
+  image: "/images/bio-photo-2026.jpg",
   author: {
     name: "Abdulrahman Diaa",
     jobTitle: "PhD candidate",

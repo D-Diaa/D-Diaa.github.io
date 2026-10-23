@@ -28,9 +28,9 @@ const navClass =
       class="flex min-w-0 shrink-0 items-center gap-2 font-semibold transition-colors hover:text-[var(--color-accent)]"
       aria-label={`${siteConfig.title}, home`}
     >
-      <img src="/favicon.png" alt="" class="h-7 w-7 shrink-0 rounded-full" />
-      <span class="hidden text-base sm:inline">{siteConfig.title}</span>
-      <span class="text-sm sm:hidden">{siteConfig.shortTitle}</span>
+      <img src={siteConfig.image} style="object-fit:cover; object-position:50% 35%;" alt="" class="h-7 w-7 shrink-0 rounded-full" />
+      <span class="hidden text-base leading-none sm:inline">{siteConfig.title}</span>
+      <span class="text-sm leading-none sm:hidden">{siteConfig.shortTitle}</span>
     </a>
 
     <div class="flex min-w-0 items-center gap-1 sm:gap-2">
