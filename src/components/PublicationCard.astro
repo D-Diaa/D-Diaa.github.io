@@ -16,6 +16,7 @@ interface Citation {
   type: "article" | "inproceedings" | "misc" | "unpublished";
   key: string;
   authors: string[];
+  howpublished?: string;
   booktitle?: string;
   journal?: string;
   series?: string;
@@ -64,6 +65,7 @@ const actionClass =
 const citationFields = [
   ["author", publication.citation.authors.join(" and ")],
   ["title", `{${publication.title}}`],
+  ["howpublished", publication.citation.howpublished],
   ["booktitle", publication.citation.booktitle],
   ["journal", publication.citation.journal],
   ["series", publication.citation.series],

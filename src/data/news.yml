@@ -1,4 +1,8 @@
 # Most recent items should appear first. `href` is optional.
+- date: Dec 2026
+  text: Released Palette, a new preprint on scalable and accurate private vector search.
+  href: /publications#diaa2026palette
+
 - date: Aug 2026
   text: Released SwordStamp, a new preprint on order-robust semantic watermarking over sub-sentence units.
   href: /publications#diaa2026semantic

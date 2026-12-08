@@ -1,6 +1,45 @@
 - authors:
     - name: "Abdulrahman Diaa"
       highlight: true
+    - name: "Rasoul Akhavan Mahdavi"
+      highlight: false
+    - name: "Sarvar Patel"
+      highlight: false
+    - name: "Joon Young Seo"
+      highlight: false
+    - name: "Kevin Yeo"
+      highlight: false
+  title: "Palette: Scalable and Accurate Private Vector Search"
+  topic: "Privacy-Preserving Machine Learning"
+  venue: "Cryptology ePrint Archive"
+  year: 2026
+  citation:
+    type: misc
+    key: diaa2026palette
+    authors:
+      - Abdulrahman Diaa
+      - Rasoul Akhavan Mahdavi
+      - Sarvar Patel
+      - Joon Young Seo
+      - Kevin Yeo
+    howpublished: "Cryptology {ePrint} Archive, Paper 2026/3178"
+    url: https://eprint.iacr.org/2026/3178
+  abstract: >-
+    Private vector search lets a client find similar items in a server's collection without revealing its query. Existing single-server systems pay for accuracy at scale with large client state, many round trips, or per-client state at the server. We present Palette, an inverted-file index designed for private information retrieval (PIR): the client selects clusters near its query, retrieves them through PIR, and scores their vectors locally.
+    For the same number of vectors, many small clusters cover more relevant items than one large cluster, but fetching them naively would require multiple scans of the index. Palette partitions the clusters into colors and places nearby clusters in different colors. Retrieving one cluster per color then keeps most of that coverage in a single scan. Local scoring lets us compress vectors with product quantization, reducing server work, communication costs, and the client's centroid storage.
+    For large databases, Palette² reduces client storage further by composing two Palette indexes: the client uses a coarse index to select clusters in a fine index without storing the fine centroids. Instantiated with ReInsPIRe, which we optimize for partitioned databases, the two designs use one and two online rounds, respectively, and scale to many users without persistent per-client server state.
+    On 100 million SIFT vectors, both designs reach 90% Recall@10 with about 0.6 s of WAN latency, over 5× faster than every baseline, and over 2.6× less communication. Palette and Palette² keep 128 and 16 MiB of state, at least 8× and 66× less than any baseline.
+  links:
+    - type: "paper"
+      url: "https://eprint.iacr.org/2026/3178"
+      label: "Paper"
+    - type: "code"
+      url: "https://github.com/google/palette"
+      label: "Code"
+
+- authors:
+    - name: "Abdulrahman Diaa"
+      highlight: true
     - name: "Jonathan Petit"
       highlight: false
     - name: "Florian Kerschbaum"

@@ -17,6 +17,7 @@ interface Citation {
   type: "article" | "inproceedings" | "misc" | "unpublished";
   key: string;
   authors: string[];
+  howpublished?: string;
   booktitle?: string;
   journal?: string;
   series?: string;
@@ -64,6 +65,7 @@ const searchText = (publication: Publication) =>
     ...publication.authors.map((author) => author.name),
     ...publication.citation.authors,
     publication.citation.key,
+    publication.citation.howpublished,
     publication.citation.booktitle,
     publication.citation.journal,
     publication.citation.series,
